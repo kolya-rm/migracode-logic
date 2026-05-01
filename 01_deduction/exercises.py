@@ -36,7 +36,7 @@ def grade_outcome(grades: list[float]) -> str:
 # and write a one-line comment explaining what was wrong.
 def can_drive(age: int, has_license: bool) -> bool:
     # Rule: a person can drive if they have a license OR they are 16+.
-    return has_license or age >= 16
+    return has_license and age >= 16
 
 
 # Exercise 4
