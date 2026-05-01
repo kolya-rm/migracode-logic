@@ -39,8 +39,9 @@ def most_likely_bug(symptoms: set[str], candidates: dict[str, set[str]]) -> str:
 # Which one should we accuse? Write your answer and reasoning as a comment.
 #
 # YOUR ANSWER:
+# Suspect B
 # YOUR REASONING:
-
+# Because of his 1 contradicts clue make impossible his explanation.
 
 if __name__ == "__main__":
     assert diagnose("ModuleNotFoundError: No module named 'requests'") == "missing dependency"
