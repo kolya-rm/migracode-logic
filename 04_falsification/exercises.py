@@ -38,7 +38,7 @@ def falsify_reverse_words() -> list[str]:
 def falsify_is_positive() -> list:
     # Inputs that show is_positive doesn't really do what it claims.
     # TODO
-    return []
+    return [2147483648, 2147483649]
 
 
 def falsify_first_duplicate() -> list[list]:
