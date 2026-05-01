@@ -91,7 +91,7 @@ def get_flag(byte: int, i: int) -> bool:
 # Return -log2(p) in bits. Assume 0 < p <= 1.
 def information_bits(p: float) -> float:
     # TODO
-    pass
+    return -math.log2(p)
 
 
 # Exercise 9 — yes/no questions to find a value.
