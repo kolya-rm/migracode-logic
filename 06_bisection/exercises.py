@@ -4,9 +4,17 @@
 # Exercise 1
 # Implement classic binary search on a sorted list.
 # Return the index of `target`, or -1 if not found.
-def binary_search(sorted_list: list[int], target: int) -> int:
-    # TODO
-    pass
+def binary_search(sorted_list: list[int], target: int) -> int | None:
+    lo, hi = 0, len(sorted_list) -1
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        if sorted_list[mid] == target:
+            return mid
+        if sorted_list[mid] < target:
+            lo = mid + 1
+        else:
+            hi = mid - 1
+    return None
 
 
 # Exercise 2
