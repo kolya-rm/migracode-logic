@@ -23,14 +23,12 @@ def AND(a: bool, b: bool) -> bool:
 
 # 1c — OR using NANDs. (Hint: De Morgan — OR(a,b) = NAND(NOT a, NOT b).)
 def OR(a: bool, b: bool) -> bool:
-    # TODO
-    pass
+    return NAND(not a, not b)
 
 
 # 1d — XOR using NANDs. (Classic 4-NAND construction; google/derive it.)
 def XOR(a: bool, b: bool) -> bool:
-    # TODO
-    pass
+    return NAND(NAND(NAND(a, b), a), NAND(NAND(a,b),b))
 
 
 # Exercise 2 — apply De Morgan to simplify.
