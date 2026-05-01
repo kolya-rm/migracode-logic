@@ -13,8 +13,7 @@ def domain_size_range(a: int, b: int) -> int:
 # Return the size of the domain for "all possible orderings of n distinct items".
 # (Hint: this is n!)
 def domain_size_orderings(n: int) -> int:
-    # TODO
-    pass
+    return factorial(n)
 
 
 # Exercise 3
