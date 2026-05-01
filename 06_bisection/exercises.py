@@ -1,5 +1,5 @@
 """Bisection exercises."""
-
+import math
 
 # Exercise 1
 # Implement classic binary search on a sorted list.
@@ -21,8 +21,7 @@ def binary_search(sorted_list: list[int], target: int) -> int | None:
 # How many bisection steps are needed in the WORST case to find a number
 # in a range of size n? (Hint: ceil(log2(n)).)
 def worst_case_steps(n: int) -> int:
-    # TODO
-    pass
+    return math.ceil(math.log2(n))
 
 
 # Exercise 3 — bug bisection.
