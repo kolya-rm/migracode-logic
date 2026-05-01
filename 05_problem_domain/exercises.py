@@ -6,8 +6,7 @@ from math import factorial
 # Exercise 1
 # Return the size of the problem domain for "all integers from a to b inclusive".
 def domain_size_range(a: int, b: int) -> int:
-    # TODO
-    pass
+    return b - a + 1
 
 
 # Exercise 2
