@@ -40,8 +40,7 @@ def transform(s: str) -> str:
 #
 # Your hypothesis (write it here): ______________________________
 def guess(numbers: list[int]) -> bool:
-    # TODO
-    pass
+    return not sum(numbers) % 2
 
 
 if __name__ == "__main__":
