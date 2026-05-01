@@ -66,7 +66,7 @@ def bits_needed(n_options: int) -> int:
 # Return the maximum number of distinct values you can encode in n bits.
 def max_values(n_bits: int) -> int:
     # TODO
-    pass
+    return 2 ** n_bits
 
 
 # Exercise 6 — packing flags into a byte.
