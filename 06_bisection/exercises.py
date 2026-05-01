@@ -1,11 +1,12 @@
 """Bisection exercises."""
 import math
+from typing import Optional
 
 # Exercise 1
 # Implement classic binary search on a sorted list.
 # Return the index of `target`, or -1 if not found.
-def binary_search(sorted_list: list[int], target: int) -> int | None:
-    lo, hi = 0, len(sorted_list) -1
+def binary_search(sorted_list: list[int], target: int) -> Optional[int]:
+    lo, hi = 0, len(sorted_list) - 1
     while lo <= hi:
         mid = (lo + hi) // 2
         if sorted_list[mid] == target:
@@ -14,7 +15,7 @@ def binary_search(sorted_list: list[int], target: int) -> int | None:
             lo = mid + 1
         else:
             hi = mid - 1
-    return None
+    return -1
 
 
 # Exercise 2
@@ -29,9 +30,17 @@ def worst_case_steps(n: int) -> int:
 # `is_broken(name)` returns True if that release contains the bug. The bug
 # was introduced at some point and persists from then on.
 # Find the FIRST broken release using bisection, with O(log n) calls.
-def first_broken_release(releases: list[str], is_broken) -> str | None:
-    # TODO
-    pass
+def first_broken_release(releases: list[str], is_broken) -> Optional[str]:
+    lo, hi = 0, len(releases) - 1
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        if not is_broken(releases[mid]) and is_broken(releases[mid + 1]):
+            return releases[mid + 1]
+        if (is_broken(releases[mid])):
+            hi = mid - 1
+        else:
+            lo = mid + 1
+    return None
 
 
 if __name__ == "__main__":
