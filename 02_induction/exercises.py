@@ -13,8 +13,7 @@ Afterwards, try to find a counter-example that would break your guess.
 #   f(4) -> 16
 # Induce the rule and implement it.
 def f(n: int) -> int:
-    # TODO
-    pass
+    return n ** 2
 
 
 # Exercise 2
