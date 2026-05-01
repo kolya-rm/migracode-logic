@@ -39,8 +39,7 @@ def allowed_v1(is_admin: bool, is_active: bool) -> bool:
 
 
 def allowed_v2(is_admin: bool, is_active: bool) -> bool:
-    # TODO: write the De Morgan equivalent (without using `not (... or ...)`).
-    pass
+    return is_admin and is_active
 
 
 # Exercise 3 — a real predicate.
