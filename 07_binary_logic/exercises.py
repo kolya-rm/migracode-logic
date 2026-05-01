@@ -18,8 +18,7 @@ def NOT(a: bool) -> bool:
 
 # 1b — AND using NANDs. (Hint: AND = NOT(NAND).)
 def AND(a: bool, b: bool) -> bool:
-    # TODO: must call only NAND (and NOT, which itself is built from NAND)
-    pass
+    return not NAND(a, b)
 
 
 # 1c — OR using NANDs. (Hint: De Morgan — OR(a,b) = NAND(NOT a, NOT b).)
