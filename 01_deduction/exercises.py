@@ -21,8 +21,13 @@ def is_strong_password(password: str) -> bool:
 #   - A student gets honors if they pass AND average >= 9.
 # Return one of: "fail", "pass", "honors".
 def grade_outcome(grades: list[float]) -> str:
-    # TODO
-    pass
+    average = sum(grades) / len(grades)
+    if average >= 9:
+        return "honors"
+    elif average >= 5:
+        return "pass"
+    else:
+        return "fail"
 
 
 # Exercise 3 — find the broken premise.
