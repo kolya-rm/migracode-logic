@@ -46,8 +46,13 @@ def can_drive(age: int, has_license: bool) -> bool:
 #   "Buzz"     if divisible by 5
 #   str(n)     otherwise
 def fizzbuzz(n: int) -> str:
-    # TODO
-    pass
+    if not n % 3 and not n % 5:
+        return "FizzBuzz"
+    elif not n % 3:
+        return "Fizz"
+    elif not n % 5:
+        return "Buzz"
+    return str(n)
 
 
 if __name__ == "__main__":
