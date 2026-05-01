@@ -84,7 +84,7 @@ def pack_flags(flags: list[bool]) -> int:
 # Exercise 7 — unpack the i-th flag from an integer byte.
 def get_flag(byte: int, i: int) -> bool:
     # TODO
-    pass
+    return bin(byte)[len(bin(byte)) - 1 - i] == "1"
 
 
 # Exercise 8 — Shannon information.
