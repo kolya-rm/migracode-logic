@@ -44,7 +44,7 @@ def falsify_is_positive() -> list:
 def falsify_first_duplicate() -> list[list]:
     # Lists that break first_duplicate (think about types or performance).
     # TODO
-    return []
+    return [[1, 2, True], [False, 2, 0]]
 
 if __name__ == "__main__":
     rw = falsify_reverse_words()
