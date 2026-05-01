@@ -36,9 +36,7 @@ def number_of_codes() -> int:
 # After constraint B: it is also > 500. -> domain size?
 # After constraint C: it ends in 0.     -> domain size?
 def reduced_domain_sizes() -> tuple[int, int, int]:
-    # Return (after_A, after_B, after_C)
-    # TODO
-    pass
+   return (500, 250, 50)
 
 
 if __name__ == "__main__":
