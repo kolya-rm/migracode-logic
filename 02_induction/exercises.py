@@ -23,8 +23,8 @@ def f(n: int) -> int:
 #   "python"  -> "Python"
 # Induce a rule for transforming strings.
 def transform(s: str) -> str:
-    # TODO
-    pass
+    s[0].capitalize()
+    return s
 
 
 # Exercise 3 — the danger of induction.
