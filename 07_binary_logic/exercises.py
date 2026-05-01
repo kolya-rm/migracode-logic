@@ -100,7 +100,7 @@ def information_bits(p: float) -> float:
 # assuming optimal bisection.
 def questions_needed(n: int) -> int:
     # TODO
-    pass
+    return math.ceil(math.log2(n))
 
 
 if __name__ == "__main__":
