@@ -26,8 +26,9 @@ def diagnose(error_message: str) -> str:
 # predicts a set of symptoms. Return the bug that explains the MOST
 # of the observed symptoms. Ties: return any of the tied names.
 def most_likely_bug(symptoms: set[str], candidates: dict[str, set[str]]) -> str:
-    # TODO
-    pass
+    for key in candidates:
+        if candidates[key] == symptoms:
+            return key
 
 
 # Exercise 3 — beware over-confident abduction.
