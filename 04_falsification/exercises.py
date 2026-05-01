@@ -25,6 +25,7 @@ def first_duplicate(items: list) -> object:
         seen.append(x)
     return None
 
+
 # Exercise — write at least 2 inputs that FALSIFY each claim.
 # (Hint: think about empty inputs, whitespace, types, very large/small values,
 # non-hashable items, unicode, ordering...)
@@ -37,7 +38,7 @@ def falsify_reverse_words() -> list[str]:
 def falsify_is_positive() -> list:
     # Inputs that show is_positive doesn't really do what it claims.
     # TODO
-    return [2147483648, 2147483649]
+    return [True, 2.0]
 
 
 def falsify_first_duplicate() -> list[list]:
