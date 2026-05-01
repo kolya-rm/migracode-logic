@@ -10,8 +10,15 @@
 #   "ConnectionRefusedError"                           -> "service is down"
 # Anything else                                        -> "unknown — investigate"
 def diagnose(error_message: str) -> str:
-    # TODO
-    pass
+    if error_message == "ModuleNotFoundError: No module named 'requests'":
+        return "missing dependency"
+    if error_message == "PermissionError: [Errno 13] Permission denied":
+        return "file permissions"
+    if error_message == "SyntaxError: invalid syntax":
+        return "typo in source code"
+    if error_message == "ConnectionRefusedError":
+        return "service is down"
+    return "unknown — investigate"
 
 
 # Exercise 2
