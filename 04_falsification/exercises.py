@@ -32,7 +32,7 @@ def first_duplicate(items: list) -> object:
 def falsify_reverse_words() -> list[str]:
     # Each item is an input string that demonstrates a problem.
     # TODO: add inputs that show the function is wrong or unclear.
-    return []
+    return ["first   second", "  first"]
 
 
 def falsify_is_positive() -> list:
