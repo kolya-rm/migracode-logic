@@ -1,3 +1,5 @@
+import re
+
 """Deduction exercises.
 
 For each TODO, apply the stated rule(s) and return the deduced result.
@@ -8,8 +10,9 @@ For each TODO, apply the stated rule(s) and return the deduced result.
 # Rule: a password is "strong" if it has at least 8 characters
 # AND contains at least one digit.
 def is_strong_password(password: str) -> bool:
-    # TODO: implement the deduction
-    pass
+    if re.search("[0-9]", password):
+        return len(password) >= 8
+    return False
 
 
 # Exercise 2
