@@ -13,8 +13,7 @@ def NAND(a: bool, b: bool) -> bool:
 
 # 1a — NOT using one NAND. (Hint: what is NAND(x, x)?)
 def NOT(a: bool) -> bool:
-    # TODO: must call only NAND
-    pass
+    return NAND(a, a)
 
 
 # 1b — AND using NANDs. (Hint: AND = NOT(NAND).)
