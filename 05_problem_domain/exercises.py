@@ -27,8 +27,7 @@ def domain_size_passwords(alphabet_size: int, length: int) -> int:
 # A 3-character "code" uses uppercase letters AND digits.
 # How many possible codes are there?
 def number_of_codes() -> int:
-    # TODO
-    pass
+    return domain_size_passwords(26 + 10, 3)
 
 
 # Exercise 5 — reducing the domain
