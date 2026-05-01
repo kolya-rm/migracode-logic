@@ -20,8 +20,7 @@ def domain_size_orderings(n: int) -> int:
 # Return the size of the domain for "all passwords of length L using
 # an alphabet of size A".
 def domain_size_passwords(alphabet_size: int, length: int) -> int:
-    # TODO
-    pass
+    return alphabet_size ** length
 
 
 # Exercise 4
