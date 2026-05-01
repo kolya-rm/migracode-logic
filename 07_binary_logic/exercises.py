@@ -48,8 +48,7 @@ def allowed_v2(is_admin: bool, is_active: bool) -> bool:
 #   - AND (they are an admin OR their account is older than 7 days)
 #   - AND they are NOT banned.
 def can_comment(logged_in: bool, is_admin: bool, account_age_days: int, banned: bool) -> bool:
-    # TODO
-    pass
+    return logged_in and (is_admin or account_age_days > 7) and not banned
 
 
 # --- Binary Information Theory exercises ---
