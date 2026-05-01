@@ -59,7 +59,7 @@ def can_comment(logged_in: bool, is_admin: bool, account_age_days: int, banned: 
 # distinct values. (n_options=1 -> 0 bits; 2 -> 1; 3 -> 2; 256 -> 8)
 def bits_needed(n_options: int) -> int:
     # TODO (hint: math.ceil(math.log2(n_options)) for n_options > 1)
-    return math.ceil(math.log(n_options))
+    return math.ceil(math.log2(n_options))
 
 
 # Exercise 5
@@ -75,8 +75,11 @@ def max_values(n_bits: int) -> int:
 #   pack_flags([True, False, True])  -> 0b101 == 5
 def pack_flags(flags: list[bool]) -> int:
     # TODO
-    pass
-
+    result = 0
+    for i in range(len(flags)):
+        if (flags[i]):
+            result = result + 2 ** i
+    return result
 
 # Exercise 7 — unpack the i-th flag from an integer byte.
 def get_flag(byte: int, i: int) -> bool:
