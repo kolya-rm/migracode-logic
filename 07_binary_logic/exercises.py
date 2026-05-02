@@ -18,12 +18,12 @@ def NOT(a: bool) -> bool:
 
 # 1b — AND using NANDs. (Hint: AND = NOT(NAND).)
 def AND(a: bool, b: bool) -> bool:
-    return not NAND(a, b)
+    return NOT(NAND(a, b))
 
 
 # 1c — OR using NANDs. (Hint: De Morgan — OR(a,b) = NAND(NOT a, NOT b).)
 def OR(a: bool, b: bool) -> bool:
-    return NAND(not a, not b)
+    return NAND(NOT(a), NOT(b))
 
 
 # 1d — XOR using NANDs. (Classic 4-NAND construction; google/derive it.)
